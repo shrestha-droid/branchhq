@@ -66,13 +66,13 @@
     <p class="locked" id="locked"></p>
 
     <div class="pay" id="pay">
-      <h3>The full report, ₹799</h3>
-      <p class="hint" style="margin-top:6px">Every problem with where it is, why it matters and how to fix it, plus a fix instruction you can paste straight into Lovable, Bolt or Cursor. One free re-check within 30 days, and the badge once it passes. Outside India: $9.</p>
+      <h3>The full report, ₹2,999</h3>
+      <p class="hint" style="margin-top:6px">Every problem with where it is, why it matters and how to fix it, plus a fix instruction you can paste straight into Lovable, Bolt or Cursor. One free re-check within 30 days, and the badge once it passes. Outside India: $49.</p>
       <form class="request" action="https://formsubmit.co/shresthakp07@gmail.com" method="POST" style="margin-top:12px">
         <input type="hidden" name="_subject" value="Branch HQ: Launch Check full report">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_next" value="https://branchhq.online/thanks.html">
-        <input type="hidden" name="need" value="Launch Check full report (₹799 / $9)">
+        <input type="hidden" name="need" value="Launch Check full report (₹2,999 / $49)">
         <input type="hidden" name="repository" id="repoField">
         <input type="hidden" name="result" id="resultField">
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
@@ -101,7 +101,7 @@
 
   <div class="stat">
     <b>35 of 94</b>
-    <p>Lovable apps we checked had at least one serious problem. Every one was read by hand before it was counted. <small>The same rules have been measured on <b>137 public codebases</b>, over 16 million lines of code.</small></p>
+    <p>Lovable apps we checked had at least one serious problem. Every one was read by hand before it was counted. <small>The same rules have been measured on <b>129 public codebases</b>, over 16 million lines of code.</small></p>
   </div>
 
   <p class="note">A pass means these checks found nothing serious on that date. It is not a guarantee, a certificate or a penetration test. Need a company's code reviewed, with a call and a re-check? See the <a href="check.html">security review</a> and the <a href="dpdp.html">DPDP evidence pack</a>.</p>
@@ -130,7 +130,7 @@
       $('status').textContent = ''
       history.replaceState(null, '', '?repo=' + encodeURIComponent(d.repo))
     } catch {
-      $('status').textContent = 'The checker could not be reached. Try again in a minute.'
+      $('status').innerHTML = 'The online checker is paused for a few days. Please come back soon, or check the code on your own computer with the <a href="./#install">desktop app</a>, or email <a href="mailto:hello@branchhq.online">hello@branchhq.online</a>.'
     } finally { clearTimeout(slow); $('go').disabled = false }
   })
   function show(d) {
