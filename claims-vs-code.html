@@ -22,7 +22,7 @@
   .q { margin: 28px 0 0; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px 22px 18px; }
   .q h2 { margin: 0; font-size: 17px; font-weight: 600; }
   .q .num { font-family: ui-monospace, Menlo, monospace; color: var(--accent-soft); font-size: 13px; margin-right: 8px; }
-  .row { display: grid; grid-template-columns: 130px 1fr; gap: 12px; margin-top: 14px; }
+  .row { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 12px; margin-top: 14px; }
   .row .label { color: var(--faint); font-size: 12.5px; letter-spacing: .06em; text-transform: uppercase; padding-top: 3px; }
   .row p { margin: 0; color: var(--muted); }
   .verdict { display: inline-block; font-size: 12.5px; font-weight: 600; border-radius: 999px; padding: 2px 10px; border: 1px solid; }
@@ -33,7 +33,7 @@
   h3 { font-size: 15px; font-weight: 600; margin: 44px 0 0; }
   ul { color: var(--muted); padding-left: 20px; }
   .note { margin-top: 32px; color: var(--faint); font-size: 13px; }
-  @media (max-width: 600px) { .summary { grid-template-columns: 1fr; } .row { grid-template-columns: 1fr; gap: 2px; } }
+  @media (max-width: 600px) { .summary { grid-template-columns: 1fr; } .row { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
 </style>
 </head>
 <body>

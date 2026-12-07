@@ -151,7 +151,8 @@
     $('resultField').value = d.grade + ': ' + d.verdict
     $('pay').style.display = d.counts.serious + d.counts.should > 0 ? '' : 'none'
     $('passed').style.display = d.passed ? '' : 'none'
-    $('badgeCode').value = '[![Branch HQ check](' + API + '/badge/github/' + d.repo + '.svg)](' + API + '/r/github/' + d.repo + ')'
+    const s = d.stamp ? '?s=' + d.stamp : ''
+    $('badgeCode').value = '[![Branch HQ check](' + API + '/badge/github/' + d.repo + '.svg' + s + ')](' + API + '/r/github/' + d.repo + s + ')'
     $('result').style.display = 'block'
     $('result').scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
