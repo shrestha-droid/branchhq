@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DPDP Gap Assessment for Security and Privacy Firms</title>
+<meta name="description" content="For cybersecurity and privacy firms that run DPDP gap assessments for their clients. Runs on your own machine with fixed rules and no AI: the client's answers, documents and code become a status for each of the 45 duties on our list, with an action plan and a report under your firm's name.">
+<link rel="icon" type="image/png" href="icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="offer.css">
+</head>
+<body>
+<main>
+  <div class="eyebrow"><a href="./">&larr; Branch HQ</a> · <a href="dpdp.html">DPDP</a> · Gap assessment</div>
+  <h1>The DPDP gap assessment your firm runs on its own machine.</h1>
+  <p class="lead">For cybersecurity and privacy firms that assess clients against India's DPDP Act 2023 and Rules 2025. <code>branchhq assess</code> takes the client's answers, their documents and, if you have it, their code, and gives each of the 45 duties on our list a status. You review it, record your own findings, and hand over a report under your firm's name. It finds the gaps, shows what to do about each, and tracks them until they are closed.</p>
+
+  <div class="law">
+    <div><b>45 duties</b>on our list, each with its section of the Act or rule, the date it applies from, and the documents that would back it.</div>
+    <div><b>On your machine</b>The client's answers, documents and code stay with your firm. The client's code is read, never run.</div>
+    <div><b>Fixed rules, no AI</b>The same answers, documents, code and review give the same statuses every time. It works offline.</div>
+    <div><b>Your firm's name</b>on the client form, the report and its editable Word copy, with a partner licence.</div>
+  </div>
+
+  <h2>How an assessment runs</h2>
+  <ol class="steps">
+    <li><span><code>branchhq assess init</code> makes one form for the client: a single file that opens in a browser and loads nothing from the internet. They answer each duty's questions yes, partly or no, name the documents that back it, and list where they hold personal data and what they do with it.</span></li>
+    <li><span>Several people can answer: each saves their own copy, and the answers are merged. The client's documents go in the same folder.</span></li>
+    <li><span><code>branchhq assess run</code> gives each duty a status. Add the client's code repositories, and a folder of exported files to scan, if you have them.</span></li>
+    <li><span>You review in a spreadsheet: accept documents, record your own finding with how you checked it, set aside a code finding with your reason, and write an owner and a due date. Add your own summary, then run again.</span></li>
+    <li><span>Each run goes into the client's sealed record and shows what changed since the last one. If the answers, documents or code behind your "met", an accepted document or a set-aside finding change, that decision is cleared for you to look again.</span></li>
+  </ol>
+
+  <h2>What you get</h2>
+  <ul class="checks">
+    <li><strong>A status per duty:</strong> Gap, To check, Not answered, Only claimed, Backed by a document, Seen in code, Checked by the consultant, or Does not apply. Where the client says yes and the code shows otherwise, the report says "contradicted by code".</li>
+    <li><strong>Evidence from four places:</strong> the client's answers; their documents (PDF, Word, Excel, PowerPoint and plain text files), searched for the words such a document would normally contain; their code, for the personal data it stores and the companies it sends it to, with the file and line; and, if you give one, a folder of spreadsheets, CSV files and database dumps, where only counts and column names are recorded, never the values.</li>
+    <li><strong>Penalty ceiling and work order:</strong> each open duty shows the most the Act's Schedule allows for that kind of breach, not an estimate. Open items come in the order to work on them: gaps first, those the code contradicts ahead, then items to check, not answered and only claimed; within each, the heaviest ceiling first.</li>
+    <li><strong>An action plan:</strong> a spreadsheet of open duties with what to do, the documents that would back each one, the owner and the due date.</li>
+    <li><strong>A data inventory and processing register:</strong> each activity the client described, with what is still not recorded (purpose, legal basis, how long it is kept), and the companies the code sends personal data to that the client never named.</li>
+    <li><strong>Starter drafts</strong> for areas still open: a privacy notice, breach messages, a retention schedule, processor contract clauses, and a procedure for requests and grievances. Each is marked as a starting point for a lawyer to check.</li>
+    <li><strong>A report under your firm's name,</strong> as a PDF when Chrome or Edge is installed, with an editable Word copy of each run that is never overwritten.</li>
+    <li><strong>A sealed record:</strong> each run is added to a hash-chained record that <code>branchhq verify</code> checks, so an altered entry shows. It is signed with your firm's key if you set one, and timestamped by an independent timestamp service. That timestamp is the only step that uses the network; <code>--no-timestamp</code> sends nothing off the machine.</li>
+  </ul>
+
+  <h2>What it does not do</h2>
+  <ul class="checks">
+    <li><strong>The duty list has not yet been reviewed by a lawyer or privacy professional.</strong> The report says so, and each duty, its source and its date should be treated as a draft until it has been.</li>
+    <li><strong>It is not legal advice and certifies nothing.</strong> A duty with no gap shown may still be unmet, and "Seen in code" means a mechanism exists, not that it works.</li>
+    <li><strong>It does not audit or contact vendors.</strong> What it knows about processors comes from the client's answers, documents and code.</li>
+    <li><strong>It does not connect to live databases, cloud accounts or email.</strong> It reads only the files in the client's folder, the code you point it at and the folder you ask it to scan.</li>
+    <li><strong>Images and scanned documents are not read.</strong> The report lists any document it could not search.</li>
+    <li><strong>Some ground is left out:</strong> exemptions under section 17 and the Rules, consent managers, processing by the State, other laws and sector rules beyond one question on transfers, and data on paper.</li>
+  </ul>
+
+  <div class="cta">
+    <h2>Ask for a demo</h2>
+    <p>The assessment is not in the public download yet. If your firm runs DPDP gap assessments, ask for a demo and we will walk you through one, from the client form to the report.</p>
+    <a class="btn" href="check.html?need=Gap%20assessment%20demo%20(security%20and%20privacy%20firms)#request">Ask for a demo</a>
+  </div>
+  <p class="note">We are not a law firm. The assessment sets out the client's answers, the documents you accepted, what you checked yourself, and what an automated check of the code found, against a list of duties; your firm and the client's lawyer decide what it means.</p>
+</main>
+</body>
+</html>
