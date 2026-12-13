@@ -15,7 +15,7 @@ Its Health Check finds the mistakes AI-built apps ship with, at the exact file a
 - secret keys sent to the browser
 - injection holes
 
-Website: https://shrestha-droid.github.io/branchhq
+Website: https://branchhq.online
 
 ## Download
 - [Mac (Apple silicon)](https://github.com/shrestha-droid/branchhq/releases/latest/download/branch-hq-mac-arm64.dmg)
@@ -28,4 +28,4 @@ All versions and release notes: [Releases](https://github.com/shrestha-droid/bra
 - Keys are encrypted with the operating system's keychain.
 - With a local model, nothing leaves the machine.
 - No analytics or tracking.
-- What the app connects to, and how to turn each connection off: [For IT](https://shrestha-droid.github.io/branchhq/it.html).
+- What the app connects to, and how to turn each connection off: [For IT](https://branchhq.online/it.html).
